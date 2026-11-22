@@ -1,0 +1,1 @@
+"""Endpoint-specific API request templates."""

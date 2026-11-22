@@ -1,0 +1,6 @@
+venv/
+venv2/
+__pycache__/
+.pytest_cache/
+reports/*.xml
+reports/*.html
